@@ -10,8 +10,7 @@ function Footer() {
           <span>La Boîte à Merveilles</span>
         </div>
         <p className="footer-text">
-          Présentation interactive du roman d'Ahmed Sefrioui — réalisée pour le Lycée Mohamed V,
-          1ère année du baccalauréat.
+          Présentation interactive du roman d'Ahmed Sefrioui — réalisée pour ...
         </p>
         <p className="footer-signature">Créé avec passion par Mohamed </p>
       </div>
