@@ -17,7 +17,7 @@ This project was developed as a digital presentation to explore the novel, its a
 - **Literary Themes:** Understand the central themes and symbolism of the story.
 - **Responsive Design:** Designed to provide a comfortable experience across different screen sizes.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **React 18** — Building the user interface.
 - **Vite** — Development environment and build tool.
@@ -93,5 +93,5 @@ The story explores childhood, loneliness, family relationships, imagination, and
 ---
 
 <p align="center">
-  Developed with ❤️ as an educational project.
+  Developed with  as an educational project.
 </p>
